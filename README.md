@@ -1,0 +1,1 @@
+# stack with sighly link list and templates final
